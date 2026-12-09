@@ -1,5 +1,5 @@
 {
- "updated": null,
+ "updated": "2026-12-09",
  "supermarkets": [
   "Mercadona",
   "Carrefour",
@@ -13,14 +13,14 @@
    "name": "Café soluble (tipo Nescafé)",
    "unit": "200 g",
    "prices": [
-    4.0,
+    2.2,
     4.4,
     3.8,
     4.0,
     4.24
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -32,14 +32,14 @@
    "name": "Plátanos",
    "unit": "1 kg",
    "prices": [
-    1.85,
+    2.36,
     2.04,
     1.76,
     1.85,
     1.96
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -51,14 +51,14 @@
    "name": "Fruta (manzanas como referencia)",
    "unit": "1 kg",
    "prices": [
-    2.1,
+    1.5,
     2.31,
     1.99,
     2.1,
     2.23
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -70,14 +70,14 @@
    "name": "Kebab",
    "unit": "1 ud",
    "prices": [
-    3.5,
+    2.9,
     3.85,
     3.32,
     3.5,
     3.71
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -89,14 +89,14 @@
    "name": "Patatas",
    "unit": "1 kg",
    "prices": [
-    1.5,
+    0.86,
     1.65,
     1.42,
     1.5,
     1.59
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -108,14 +108,14 @@
    "name": "Guacamole",
    "unit": "1 ud",
    "prices": [
-    2.0,
+    1.0,
     2.2,
     1.9,
     2.0,
     2.12
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -127,14 +127,14 @@
    "name": "Frutos rojos congelados",
    "unit": "300 g",
    "prices": [
-    2.5,
+    2.0,
     2.75,
     2.38,
     2.5,
     2.65
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -165,14 +165,14 @@
    "name": "Pan de barra",
    "unit": "1 ud",
    "prices": [
-    0.45,
+    0.5,
     0.5,
     0.43,
     0.45,
     0.48
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -184,14 +184,14 @@
    "name": "Salsa barbacoa (cero)",
    "unit": "1 ud",
    "prices": [
-    1.5,
+    1.15,
     1.65,
     1.42,
     1.5,
     1.59
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -203,14 +203,14 @@
    "name": "Huevos M",
    "unit": "docena",
    "prices": [
-    2.75,
+    2.85,
     3.03,
     2.61,
     2.75,
     2.92
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -222,14 +222,14 @@
    "name": "Yogur proteico",
    "unit": "1 ud",
    "prices": [
-    1.5,
+    1.25,
     1.65,
     1.42,
     1.5,
     1.59
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -241,14 +241,14 @@
    "name": "Leche entera",
    "unit": "1 L",
    "prices": [
-    0.95,
+    0.96,
     1.04,
     0.9,
     0.95,
     1.01
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -279,14 +279,14 @@
    "name": "Carne picada",
    "unit": "500 g",
    "prices": [
-    3.55,
+    2.75,
     3.91,
     3.37,
     3.55,
     3.76
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -298,14 +298,14 @@
    "name": "Jamón cocido",
    "unit": "200 g",
    "prices": [
-    2.3,
+    1.49,
     2.53,
     2.18,
     2.3,
     2.44
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -317,14 +317,14 @@
    "name": "Pizza",
    "unit": "1 ud",
    "prices": [
-    2.2,
+    1.6,
     2.42,
     2.09,
     2.2,
     2.33
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -336,14 +336,14 @@
    "name": "Atún en lata",
    "unit": "pack 3",
    "prices": [
-    3.2,
+    3.3,
     3.52,
     3.04,
     3.2,
     3.39
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -355,14 +355,14 @@
    "name": "Arena para gato",
    "unit": "5 kg",
    "prices": [
-    4.0,
+    3.7,
     4.4,
     3.8,
     4.0,
     4.24
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -374,14 +374,14 @@
    "name": "Tomates",
    "unit": "1 kg",
    "prices": [
-    2.25,
+    2.0,
     2.48,
     2.14,
     2.25,
     2.39
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -393,14 +393,14 @@
    "name": "Pan de tortitas (wraps)",
    "unit": "1 ud",
    "prices": [
-    1.4,
+    1.15,
     1.54,
     1.33,
     1.4,
     1.48
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -431,14 +431,14 @@
    "name": "Yogur natural",
    "unit": "pack 4",
    "prices": [
-    1.1,
+    1.0,
     1.21,
     1.04,
     1.1,
     1.17
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -450,14 +450,14 @@
    "name": "Cápsulas de café",
    "unit": "1 ud",
    "prices": [
-    2.5,
+    2.4,
     2.75,
     2.38,
     2.5,
     2.65
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -469,14 +469,14 @@
    "name": "Tomate frito",
    "unit": "400 g",
    "prices": [
-    0.9,
+    0.45,
     0.99,
     0.85,
     0.9,
     0.95
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -488,14 +488,14 @@
    "name": "Aftershave",
    "unit": "1 ud",
    "prices": [
-    3.5,
+    5.75,
     3.85,
     3.32,
     3.5,
     3.71
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -507,14 +507,14 @@
    "name": "Pechuga de pavo",
    "unit": "200 g",
    "prices": [
-    2.1,
+    1.98,
     2.31,
     1.99,
     2.1,
     2.23
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -526,14 +526,14 @@
    "name": "Papel de cocina",
    "unit": "1 ud",
    "prices": [
-    2.7,
+    2.95,
     2.97,
     2.56,
     2.7,
     2.86
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -545,14 +545,14 @@
    "name": "Papel higiénico",
    "unit": "1 ud",
    "prices": [
-    3.5,
+    2.45,
     3.85,
     3.32,
     3.5,
     3.71
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -564,14 +564,14 @@
    "name": "Bebida energética (tipo Monster)",
    "unit": "500 ml",
    "prices": [
-    0.95,
+    0.53,
     1.04,
     0.9,
     0.95,
     1.01
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -602,14 +602,14 @@
    "name": "Pasta de dientes",
    "unit": "1 ud",
    "prices": [
-    1.6,
+    0.95,
     1.76,
     1.52,
     1.6,
     1.7
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -628,7 +628,7 @@
     1.06
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
@@ -640,14 +640,14 @@
    "name": "Espuma de afeitar",
    "unit": "1 ud",
    "prices": [
-    1.6,
+    1.35,
     1.76,
     1.52,
     1.6,
     1.7
    ],
    "auto": [
-    false,
+    true,
     false,
     false,
     false,
