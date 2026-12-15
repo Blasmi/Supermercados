@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "supermarkets": [
   "Mercadona",
   "Carrefour",
@@ -602,7 +602,7 @@
    "name": "Pasta de dientes",
    "unit": "1 ud",
    "prices": [
-    0.95,
+    1.0,
     1.76,
     1.52,
     1.6,
